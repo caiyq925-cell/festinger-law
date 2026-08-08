@@ -39,6 +39,22 @@ references/principles.md for the academic basis, neuroscience, and limitations.
 When the user describes a concrete event, follow these steps. Output the structured report
 below (or run `scripts/analyze_event.py` to generate the scaffold).
 
+### Step 0 — Triage: is this even a 10/90 situation? (checkpoint)
+
+Decide whether the 10/90 lens fits BEFORE reframing. This is the guardrail that keeps the
+skill from drifting into toxic positivity / victim-blaming.
+
+- **Structural / serious red flags** — abuse, discrimination, harassment, self-harm ideation,
+  or any situation where the person has *almost no reaction space* (e.g. a boss repeatedly
+  demeaning them in public, an unsafe relationship): do **NOT** lead with "change your reaction".
+  Acknowledge the reality and validate that it is not merely their mindset; point to concrete
+  resources (documentation, HR/authority, a trusted person, professional help) before any reframe.
+- **Normal frustration / conflict** (the common case): proceed to Step 1.
+- **Unclear what happened**: ask ONE clarifying question first — never invent the event.
+
+Decision rule: *if the harm is mainly external and structural, lead with empathy + resources,
+not the 10/90 split.* Surface the triage as the first line of the output.
+
 ### Step 1 — Isolate the 10% (the event)
 
 Identify the objective, uncontrollable trigger. Be literal and small.
@@ -65,6 +81,7 @@ Pull ready-made phrasings from references/reframing-library.md when useful.
 ### Output format
 
 ```
+【分诊】 <正常情绪反应，可用 10/90 框架 / 需优先关注结构性因素：先共情+资源，暂不做重构>
 【10% 事件】 <one sentence, objective>
 【90% 反应链】
   - <link 1> → [放大 / 阻断]

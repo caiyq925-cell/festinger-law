@@ -40,6 +40,7 @@ REFLECTION_QUESTIONS = [
 
 def build_report(event, reaction=None, context=None):
     lines = []
+    lines.append("【分诊】 （正常情绪反应可用 10/90 框架 / 若涉及结构性伤害或几乎无反应空间，先共情+资源，暂不做重构）")
     lines.append("【10% 事件】 " + (event or "（待补充：客观、不可控的触发事件）"))
     if context:
         lines.append("【背景】 " + context)
