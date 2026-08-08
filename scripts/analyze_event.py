@@ -64,6 +64,7 @@ def build_report(event, reaction=None, context=None):
     lines.append("  3. ")
     lines.append("")
     lines.append("【90秒动作】 （生理重置：4-4-6 呼吸 / 命名情绪 / 离开现场）")
+    lines.append("【失控度自评】 （1-10：这次 90% 失控到什么程度？同场景重测追踪是否下降）")
     lines.append("")
     lines.append("【反思提问】")
     for q in REFLECTION_QUESTIONS:

@@ -89,6 +89,7 @@ Pull ready-made phrasings from references/reframing-library.md when useful.
 【关键拐点】 <where the chain could have been cut>
 【重构路径】 <2-3 concrete alternative reactions>
 【90秒动作】 <one immediate physiological reset: 呼吸/命名情绪/离开现场>
+【失控度自评】 <1-10：这次 90% 失控到什么程度？同场景重测追踪是否下降>
 ```
 
 ## In-the-moment techniques (always offer one)
